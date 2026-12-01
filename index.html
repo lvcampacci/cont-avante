@@ -1,0 +1,804 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#263c5d">
+<meta name="description" content="Avante Contabilidade. Contabilidade empresarial, fiscal, departamento pessoal e Imposto de Renda.">
+
+<title>Avante Contabilidade | Soluções Empresariais</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --blue: #263c5d;
+    --gold: #cea65c;
+    --white: #ffffff;
+    --ink: #17283e;
+    --muted: #687789;
+    --light: #f4f6f8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--ink);
+    background: var(--white);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+.container {
+    width: min(1160px, 90%);
+    margin: auto;
+}
+
+header {
+    background: white;
+    border-bottom: 1px solid #e9edf1;
+}
+
+.nav {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 27px;
+    font-weight: 900;
+    letter-spacing: -1.5px;
+    color: var(--blue);
+}
+
+.logo span { color: var(--gold); }
+
+.logo small {
+    display: block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-top: 1px;
+    color: #788494;
+}
+
+.nav-links {
+    display: flex;
+    gap: 27px;
+    align-items: center;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.nav-links a:hover { color: var(--gold); }
+
+.button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--gold);
+    color: var(--blue);
+    padding: 15px 23px;
+    font-size: 12px;
+    font-weight: 800;
+    border-radius: 3px;
+    transition: .25s;
+}
+
+.button:hover {
+    background: var(--blue);
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* HERO */
+
+.hero {
+    background: var(--blue);
+    color: white;
+    padding: 75px 0;
+    overflow: hidden;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 19px;
+}
+
+.hero h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: clamp(39px, 5vw, 63px);
+    line-height: 1.08;
+    letter-spacing: -2.5px;
+    max-width: 590px;
+}
+
+.hero h1 span { color: var(--gold); }
+
+.hero-description {
+    max-width: 450px;
+    color: #d3dce6;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 22px 0 28px;
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+    flex-wrap: wrap;
+}
+
+.hero-link {
+    font-size: 12px;
+    font-weight: 700;
+    border-bottom: 1px solid var(--gold);
+    padding-bottom: 5px;
+}
+
+.hero-visual {
+    height: 425px;
+    position: relative;
+}
+
+.hero-photo {
+    width: 84%;
+    height: 100%;
+    margin-left: auto;
+    border-radius: 3px;
+}
+
+.hero-photo-small {
+    position: absolute;
+    width: 43%;
+    height: 175px;
+    left: 0;
+    bottom: 24px;
+    border: 7px solid var(--blue);
+}
+
+.hero-label {
+    position: absolute;
+    top: 25px;
+    left: 0;
+    background: var(--gold);
+    color: var(--blue);
+    padding: 15px 18px;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+/* DESTAQUE */
+
+.gold-strip {
+    background: var(--gold);
+    padding: 23px 0;
+    color: var(--blue);
+}
+
+.strip-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.strip-content strong {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    font-weight: 900;
+}
+
+.strip-content span {
+    font-size: 12px;
+    max-width: 350px;
+    line-height: 1.6;
+}
+
+/* SERVIÇOS */
+
+section { padding: 76px 0; }
+
+.section-heading {
+    max-width: 650px;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(30px, 4vw, 44px);
+    font-weight: 900;
+    line-height: 1.13;
+    letter-spacing: -1.5px;
+}
+
+.section-heading p {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.8;
+    margin-top: 14px;
+}
+
+.services { background: var(--light); }
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.service-card {
+    background: white;
+    overflow: hidden;
+    border-radius: 3px;
+    transition: .25s;
+}
+
+.service-card:hover { transform: translateY(-5px); }
+
+.service-card img { height: 185px; }
+
+.service-content { padding: 22px; }
+
+.service-number {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 900;
+    margin-bottom: 12px;
+}
+
+.service-content h3 {
+    font-size: 16px;
+    font-weight: 800;
+    margin-bottom: 9px;
+    color: var(--blue);
+}
+
+.service-content p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* IMPOSTO DE RENDA */
+
+.ir-section {
+    background: #f4f6f8;
+    padding: 75px 0;
+}
+
+.ir-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.ir-image {
+    height: 390px;
+    border-radius: 3px;
+}
+
+.ir-copy h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(31px, 4vw, 44px);
+    line-height: 1.13;
+    font-weight: 900;
+    letter-spacing: -1.5px;
+}
+
+.ir-copy h2 span { color: var(--gold); }
+
+.ir-copy p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.85;
+    margin: 18px 0 22px;
+}
+
+.ir-list {
+    display: grid;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.ir-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--blue);
+}
+
+.ir-item::before {
+    content: "✓";
+    display: grid;
+    place-items: center;
+    width: 23px;
+    height: 23px;
+    flex-shrink: 0;
+    background: var(--gold);
+    color: var(--blue);
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: 900;
+}
+
+/* SOBRE */
+
+.about { padding: 80px 0; }
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.about-image {
+    height: 390px;
+    border-radius: 3px;
+}
+
+.about-copy h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(31px, 4vw, 45px);
+    line-height: 1.13;
+    font-weight: 900;
+    letter-spacing: -1.5px;
+}
+
+.about-copy h2 span { color: var(--gold); }
+
+.about-copy p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+    margin: 20px 0 24px;
+}
+
+/* DESTAQUE FINAL */
+
+.differential {
+    background: var(--blue);
+    color: white;
+    padding: 62px 0;
+}
+
+.differential-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.differential h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(31px, 4vw, 44px);
+    line-height: 1.15;
+    font-weight: 900;
+}
+
+.differential h2 span { color: var(--gold); }
+
+.differential p {
+    color: #d1dbe6;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-top: 17px;
+}
+
+.differential img {
+    height: 275px;
+    border-radius: 3px;
+}
+
+/* CONTATO */
+
+.contact { padding: 75px 0; }
+
+.contact-grid {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.contact h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(32px, 4vw, 47px);
+    line-height: 1.12;
+    font-weight: 900;
+    letter-spacing: -1.5px;
+}
+
+.contact h2 span { color: var(--gold); }
+
+.contact p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 14px;
+    line-height: 1.7;
+    max-width: 540px;
+}
+
+.contact .button {
+    white-space: nowrap;
+    padding: 17px 25px;
+}
+
+/* RODAPÉ */
+
+footer {
+    background: #192d48;
+    color: white;
+    padding: 28px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-logo {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 23px;
+}
+
+.footer-logo span { color: var(--gold); }
+
+.footer-content p {
+    font-size: 11px;
+    color: #bdc9d6;
+}
+
+.whatsapp {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 10;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #20bd68;
+    color: white;
+    font-size: 24px;
+    box-shadow: 0 5px 20px #0002;
+}
+
+/* RESPONSIVO */
+
+@media(max-width: 800px) {
+    .nav-links { display: none; }
+
+    .hero-grid,
+    .about-grid,
+    .differential-grid,
+    .ir-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero { padding: 50px 0; }
+    .hero-visual { height: 340px; }
+    .hero-photo-small { height: 140px; }
+
+    .strip-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .service-grid { grid-template-columns: repeat(2, 1fr); }
+    .about-image, .ir-image { height: 300px; }
+
+    .contact-grid {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .differential img { height: 240px; }
+}
+
+@media(max-width: 520px) {
+    .nav { min-height: 70px; }
+    .logo { font-size: 24px; }
+
+    .nav .button {
+        padding: 12px 13px;
+        font-size: 10px;
+    }
+
+    .hero h1 { font-size: 40px; }
+    .hero-visual { height: 285px; }
+
+    .hero-photo-small {
+        height: 115px;
+        border-width: 5px;
+    }
+
+    .hero-label {
+        font-size: 9px;
+        padding: 12px;
+    }
+
+    section { padding: 55px 0; }
+
+    .service-grid { grid-template-columns: 1fr; }
+    .service-card img { height: 195px; }
+
+    .strip-content strong { font-size: 18px; }
+
+    .footer-content {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container nav">
+        <a href="#" class="logo">
+            AVANTE<span>.</span>
+            <small>CONTABILIDADE</small>
+        </a>
+
+        <nav class="nav-links">
+            <a href="#servicos">Serviços</a>
+            <a href="#imposto-renda">Imposto de Renda</a>
+            <a href="#sobre">A Avante</a>
+            <a href="#contato">Contato</a>
+        </nav>
+
+        <a href="#contato" class="button">Fale com um contador</a>
+    </div>
+</header>
+
+<main>
+
+<section class="hero">
+    <div class="container hero-grid">
+
+        <div>
+            <div class="eyebrow">Contabilidade para empresas</div>
+
+            <h1>
+                Seu negócio avança. Sua contabilidade acompanha.
+            </h1>
+
+            <p class="hero-description">
+                Soluções contábeis, fiscais e empresariais para quem precisa de organização, clareza nas decisões e segurança para crescer.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#contato" class="button">Converse com a Avante</a>
+                <a href="#servicos" class="hero-link">Conheça nossas soluções</a>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <img class="hero-photo"
+                 src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1100&q=85"
+                 alt="Escritório empresarial moderno">
+
+            <img class="hero-photo-small"
+                 src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=650&q=85"
+                 alt="Profissionais em reunião de negócios">
+
+            <div class="hero-label">GESTÃO • ESTRATÉGIA • RESULTADOS</div>
+        </div>
+
+    </div>
+</section>
+
+<div class="gold-strip">
+    <div class="container strip-content">
+        <strong>Mais clareza para decidir. Mais controle para crescer.</strong>
+        <span>Uma contabilidade preparada para acompanhar a rotina e as necessidades da sua empresa.</span>
+    </div>
+</div>
+
+<section class="services" id="servicos">
+    <div class="container">
+
+        <div class="section-heading">
+            <div class="eyebrow">Nossas soluções</div>
+            <h2>Contabilidade que vai além dos números.</h2>
+            <p>O suporte necessário para manter sua empresa organizada e em conformidade.</p>
+        </div>
+
+        <div class="service-grid">
+
+            <article class="service-card">
+                <img src="https://images.unsplash.com/photo-1554224154-22dec7ec8818?auto=format&fit=crop&w=850&q=85" alt="Profissional analisando relatórios financeiros">
+                <div class="service-content">
+                    <div class="service-number">01 / CONTÁBIL</div>
+                    <h3>Contabilidade empresarial</h3>
+                    <p>Registros, demonstrações e acompanhamento das informações contábeis.</p>
+                </div>
+            </article>
+
+            <article class="service-card">
+                <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=850&q=85" alt="Planejamento financeiro e documentos">
+                <div class="service-content">
+                    <div class="service-number">02 / FISCAL</div>
+                    <h3>Fiscal e tributário</h3>
+                    <p>Apuração de impostos, obrigações fiscais e orientação tributária.</p>
+                </div>
+            </article>
+
+            <article class="service-card">
+                <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=850&q=85" alt="Equipe profissional em ambiente corporativo">
+                <div class="service-content">
+                    <div class="service-number">03 / PESSOAL</div>
+                    <h3>Departamento pessoal</h3>
+                    <p>Folha de pagamento, admissões, férias e rotinas trabalhistas.</p>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<section class="ir-section" id="imposto-renda">
+    <div class="container ir-grid">
+
+        <img class="ir-image"
+             src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1100&q=85"
+             alt="Documentos e planejamento financeiro">
+
+        <div class="ir-copy">
+            <div class="eyebrow">Pessoa física e jurídica</div>
+
+            <h2>Imposto de Renda sem deixar <span>nada para trás.</span></h2>
+
+            <p>
+                A declaração exige atenção aos rendimentos, documentos, prazos e informações fiscais. A Avante auxilia pessoas físicas e empresas na organização e entrega das obrigações.
+            </p>
+
+            <div class="ir-list">
+                <div class="ir-item">Declaração de IRPF</div>
+                <div class="ir-item">Imposto de Renda Pessoa Jurídica</div>
+                <div class="ir-item">Análise de documentos e rendimentos</div>
+                <div class="ir-item">Orientação e regularização fiscal</div>
+            </div>
+
+            <a href="#contato" class="button">Solicitar atendimento</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="sobre">
+    <div class="container about-grid">
+
+        <img class="about-image"
+             src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1100&q=85"
+             alt="Ambiente de trabalho corporativo">
+
+        <div class="about-copy">
+            <div class="eyebrow">Avante Contabilidade</div>
+
+            <h2>Informação confiável para uma gestão <span>mais segura.</span></h2>
+
+            <p>
+                A rotina empresarial exige atenção a prazos, impostos, pessoas e resultados. A Avante oferece suporte contábil para que você tenha mais organização e tranquilidade na condução do seu negócio.
+            </p>
+
+            <a href="#contato" class="button">Conheça nosso atendimento</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="differential">
+    <div class="container differential-grid">
+
+        <div>
+            <div class="eyebrow">Seu próximo passo</div>
+
+            <h2>Uma empresa bem administrada começa com <span>boas decisões.</span></h2>
+
+            <p>
+                Tenha apoio para acompanhar as obrigações da empresa, entender seus números e planejar os próximos passos com mais segurança.
+            </p>
+        </div>
+
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1000&q=85"
+             alt="Equipe de profissionais trabalhando em conjunto">
+
+    </div>
+</section>
+
+<section class="contact" id="contato">
+    <div class="container contact-grid">
+
+        <div>
+            <div class="eyebrow">Vamos conversar?</div>
+
+            <h2>Leve sua empresa para o próximo nível com a <span>Avante.</span></h2>
+
+            <p>Entre em contato e descubra como podemos apoiar a gestão contábil do seu negócio.</p>
+        </div>
+
+        <a href="#" class="button whatsapp-link" target="_blank">
+            Solicitar atendimento
+        </a>
+
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <div class="container footer-content">
+        <div>
+            <div class="footer-logo">AVANTE<span>.</span></div>
+            <p>CONTABILIDADE</p>
+        </div>
+
+        <p>Contabilidade empresarial e soluções para o seu negócio.</p>
+    </div>
+</footer>
+
+<a href="#" class="whatsapp whatsapp-link" target="_blank" aria-label="WhatsApp">
+    ☎
+</a>
+
+<script>
+const WHATSAPP_NUMBER = "5500000000000";
+const MESSAGE = "Olá! Gostaria de informações sobre os serviços da Avante Contabilidade, incluindo Imposto de Renda.";
+
+document.querySelectorAll(".whatsapp-link").forEach(link => {
+    link.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(MESSAGE)}`;
+});
+</script>
+
+</body>
+</html>
